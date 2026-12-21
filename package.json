@@ -34,7 +34,7 @@
   "license": "MIT",
   "dependencies": {
     "commander": "^15.1.0",
-    "listr2": "^11.4.1"
+    "listr2": "^12.1.0"
   },
   "engines": {
     "node": ">=22.14.0"
